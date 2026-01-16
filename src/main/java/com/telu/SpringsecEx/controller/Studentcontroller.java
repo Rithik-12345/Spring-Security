@@ -1,7 +1,7 @@
-package com.telu.SpringsecEx;
+package com.telu.SpringsecEx.controller;
 
+import com.telu.SpringsecEx.model.Student;
 import jakarta.servlet.http.HttpServletRequest;
-import org.springframework.security.web.csrf.CsrfAuthenticationStrategy;
 import org.springframework.security.web.csrf.CsrfToken;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;

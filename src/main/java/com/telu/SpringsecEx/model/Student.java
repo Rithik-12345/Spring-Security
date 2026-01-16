@@ -1,4 +1,4 @@
-package com.telu.SpringsecEx;
+package com.telu.SpringsecEx.model;
 
 public class Student {
     private int id;

@@ -1,4 +1,4 @@
-package com.telu.SpringsecEx;
+package com.telu.SpringsecEx.controller;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.web.bind.annotation.GetMapping;
